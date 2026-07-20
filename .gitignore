@@ -1,0 +1,66 @@
+# ------------------------------------------------------------------
+# PlanPilot backend (Python / FastAPI) .gitignore
+# ------------------------------------------------------------------
+
+# ---- Secrets / environment ----
+.env
+.env.*
+!.env.example
+
+# ---- Local database ----
+# The SQLite dev DB can contain real user data — never commit it.
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+planpilot.db
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Python byte-code / caches ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ---- Test / type / lint caches ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+coverage.xml
+*.cover
+
+# ---- Packaging / build artifacts ----
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+.installed.cfg
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Editor / OS cruft ----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
